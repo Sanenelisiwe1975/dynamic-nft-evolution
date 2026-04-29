@@ -1,0 +1,38 @@
+{
+  "name": "evolving-elements",
+  "version": "1.0.0",
+  "description": "Dynamic on-chain evolving elemental NFTs — Hardhat v3 + TypeScript",
+  "type": "module",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:local": "hardhat run scripts/deploy.ts --network localhost",
+    "deploy:sepolia": "hardhat run scripts/deploy.ts --network sepolia",
+    "node": "hardhat node",
+    "clean": "hardhat clean"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^4.0.9",
+    "@nomicfoundation/hardhat-ignition": "^3.0.0",
+    "@nomicfoundation/hardhat-ignition-ethers": "^3.0.0",
+    "@nomicfoundation/hardhat-mocha": "^3.0.17",
+    "@nomicfoundation/hardhat-network-helpers": "^3.0.6",
+    "@nomicfoundation/hardhat-toolbox-mocha-ethers": "^3.0.4",
+    "@nomicfoundation/hardhat-typechain": "^3.0.7",
+    "@nomicfoundation/hardhat-verify": "^3.0.15",
+    "@openzeppelin/contracts": "^5.1.0",
+    "@types/chai": "^5.2.3",
+    "@types/chai-as-promised": "^8.0.1",
+    "@types/mocha": ">=10.0.10",
+    "@types/node": "^22.8.5",
+    "chai": "^6.2.2",
+    "dotenv": "^16.4.5",
+    "ethers": "^6.14.0",
+    "hardhat": "^3.4.2",
+    "keccak256": "^1.0.6",
+    "merkletreejs": "^0.4.0",
+    "mocha": "^11.0.0",
+    "typechain": "^8.3.0",
+    "typescript": "~5.8.0"
+  }
+}
